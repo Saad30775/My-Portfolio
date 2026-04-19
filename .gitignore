@@ -1,0 +1,62 @@
+# ================================
+# OS Generated Files
+# ================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ================================
+# Editor & IDE Files
+# ================================
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.sublime-project
+*.sublime-workspace
+
+# ================================
+# Logs & Temporary Files
+# ================================
+*.log
+*.tmp
+*.temp
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ================================
+# Sensitive / Private Files
+# (Add any private config files here)
+# ================================
+.env
+.env.local
+.env.*.local
+config.private.js
+secrets.js
+private/
+
+# ================================
+# If you ever add a resume PDF with
+# personal details you don't want public,
+# uncomment the line below:
+# ================================
+# resume.pdf
+# cv.pdf
+
+# ================================
+# Node / Package Files (if ever used)
+# ================================
+node_modules/
+package-lock.json
+yarn.lock
+dist/
+build/
